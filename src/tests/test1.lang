@@ -1,0 +1,61 @@
+## second test file
+
+start
+
+declare A
+declare B1
+declare ResultValue
+declare Temp2
+
+A = 5
+B1 = -15
+ResultValue = +200
+
+Temp2 = A ** 2
+ResultValue = A + B1 * 3 % 2
+
+A++
+B1--
+
+condition A == 6
+output "A is six"
+
+condition A != 10 && B1 <= -10
+output "complex logical test"
+
+condition A > 0 || !false
+output "logical OR works"
+
+#* nested style stars ***** still comment ***** *#
+
+declare FloatA
+declare FloatB
+
+FloatA = 0.123456
+FloatB = -99.5E+2
+
+FloatA += 1.5
+FloatB /= 2.0
+
+function Compute
+{
+    declare LocalVar
+    LocalVar = 100
+
+    loop
+    condition LocalVar >= 95
+    {
+        LocalVar -= 1
+        output "loop running"
+    }
+
+    return
+}
+
+else
+{
+    break
+    continue
+}
+
+finish

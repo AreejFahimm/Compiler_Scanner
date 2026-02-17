@@ -1,0 +1,127 @@
+<KEYWORD, "start", Line: 3, Col: 1>
+<KEYWORD, "declare", Line: 5, Col: 1>
+<IDENTIFIER, "A", Line: 5, Col: 9>
+<KEYWORD, "declare", Line: 6, Col: 1>
+<IDENTIFIER, "B1", Line: 6, Col: 9>
+<KEYWORD, "declare", Line: 7, Col: 1>
+<IDENTIFIER, "Result", Line: 7, Col: 9>
+<IDENTIFIER, "Value", Line: 7, Col: 15>
+<KEYWORD, "declare", Line: 8, Col: 1>
+<IDENTIFIER, "Temp2", Line: 8, Col: 9>
+<IDENTIFIER, "A ", Line: 10, Col: 1>
+<ASSIGNMENT_OP, "=", Line: 10, Col: 3>
+<INTEGER, "5", Line: 10, Col: 5>
+<IDENTIFIER, "B1 ", Line: 11, Col: 1>
+<ASSIGNMENT_OP, "=", Line: 11, Col: 4>
+<INTEGER, "-15", Line: 11, Col: 6>
+<IDENTIFIER, "Result", Line: 12, Col: 1>
+<IDENTIFIER, "Value ", Line: 12, Col: 7>
+<ASSIGNMENT_OP, "=", Line: 12, Col: 13>
+<INTEGER, "+200", Line: 12, Col: 15>
+<IDENTIFIER, "Temp2 ", Line: 14, Col: 1>
+<ASSIGNMENT_OP, "=", Line: 14, Col: 7>
+<IDENTIFIER, "A ", Line: 14, Col: 9>
+<ARITHMETIC_OP, "**", Line: 14, Col: 11>
+<INTEGER, "2", Line: 14, Col: 14>
+<IDENTIFIER, "Result", Line: 15, Col: 1>
+<IDENTIFIER, "Value ", Line: 15, Col: 7>
+<ASSIGNMENT_OP, "=", Line: 15, Col: 13>
+<IDENTIFIER, "A ", Line: 15, Col: 15>
+<ARITHMETIC_OP, "+", Line: 15, Col: 17>
+<IDENTIFIER, "B1 ", Line: 15, Col: 19>
+<ARITHMETIC_OP, "*", Line: 15, Col: 22>
+<INTEGER, "3", Line: 15, Col: 24>
+<ARITHMETIC_OP, "%", Line: 15, Col: 26>
+<INTEGER, "2", Line: 15, Col: 28>
+<IDENTIFIER, "A", Line: 17, Col: 1>
+<INC_DEC_OP, "++", Line: 17, Col: 2>
+<IDENTIFIER, "B1", Line: 18, Col: 1>
+<INC_DEC_OP, "--", Line: 18, Col: 3>
+<KEYWORD, "condition", Line: 20, Col: 1>
+<IDENTIFIER, "A ", Line: 20, Col: 11>
+<RELATIONAL_OP, "==", Line: 20, Col: 13>
+<INTEGER, "6", Line: 20, Col: 16>
+<KEYWORD, "output", Line: 21, Col: 1>
+<STRING, "A is six", Line: 21, Col: 8>
+<KEYWORD, "condition", Line: 23, Col: 1>
+<IDENTIFIER, "A ", Line: 23, Col: 11>
+<RELATIONAL_OP, "!=", Line: 23, Col: 13>
+<INTEGER, "10", Line: 23, Col: 16>
+<LOGICAL_OP, "&&", Line: 23, Col: 19>
+<IDENTIFIER, "B1 ", Line: 23, Col: 22>
+<RELATIONAL_OP, "<=", Line: 23, Col: 25>
+<INTEGER, "-10", Line: 23, Col: 28>
+<KEYWORD, "output", Line: 24, Col: 1>
+<STRING, "complex logical test", Line: 24, Col: 8>
+<KEYWORD, "condition", Line: 26, Col: 1>
+<IDENTIFIER, "A ", Line: 26, Col: 11>
+<RELATIONAL_OP, ">", Line: 26, Col: 13>
+<INTEGER, "0", Line: 26, Col: 15>
+<LOGICAL_OP, "||", Line: 26, Col: 17>
+<RELATIONAL_OP, "!", Line: 26, Col: 20>
+<BOOLEAN, "false", Line: 26, Col: 21>
+<KEYWORD, "output", Line: 27, Col: 1>
+<STRING, "logical OR works", Line: 27, Col: 8>
+<ARITHMETIC_OP, "*", Line: 29, Col: 2>
+<ARITHMETIC_OP, "**", Line: 29, Col: 23>
+<ARITHMETIC_OP, "**", Line: 29, Col: 25>
+<ARITHMETIC_OP, "*", Line: 29, Col: 27>
+<ARITHMETIC_OP, "**", Line: 29, Col: 43>
+<ARITHMETIC_OP, "**", Line: 29, Col: 45>
+<ARITHMETIC_OP, "*", Line: 29, Col: 47>
+<ARITHMETIC_OP, "*", Line: 29, Col: 49>
+<KEYWORD, "declare", Line: 31, Col: 1>
+<IDENTIFIER, "Float", Line: 31, Col: 9>
+<IDENTIFIER, "A", Line: 31, Col: 14>
+<KEYWORD, "declare", Line: 32, Col: 1>
+<IDENTIFIER, "Float", Line: 32, Col: 9>
+<IDENTIFIER, "B", Line: 32, Col: 14>
+<IDENTIFIER, "Float", Line: 34, Col: 1>
+<IDENTIFIER, "A ", Line: 34, Col: 6>
+<ASSIGNMENT_OP, "=", Line: 34, Col: 8>
+<FLOAT, "0.123456", Line: 34, Col: 10>
+<IDENTIFIER, "Float", Line: 35, Col: 1>
+<IDENTIFIER, "B ", Line: 35, Col: 6>
+<ASSIGNMENT_OP, "=", Line: 35, Col: 8>
+<FLOAT, "-99.5E+2", Line: 35, Col: 10>
+<IDENTIFIER, "Float", Line: 37, Col: 1>
+<IDENTIFIER, "A ", Line: 37, Col: 6>
+<ASSIGNMENT_OP, "+=", Line: 37, Col: 8>
+<FLOAT, "1.5", Line: 37, Col: 11>
+<IDENTIFIER, "Float", Line: 38, Col: 1>
+<IDENTIFIER, "B ", Line: 38, Col: 6>
+<ARITHMETIC_OP, "/", Line: 38, Col: 8>
+<ASSIGNMENT_OP, "=", Line: 38, Col: 9>
+<FLOAT, "2.0", Line: 38, Col: 11>
+<KEYWORD, "function", Line: 40, Col: 1>
+<IDENTIFIER, "Compute", Line: 40, Col: 10>
+<PUNCTUATOR, "{", Line: 41, Col: 1>
+<KEYWORD, "declare", Line: 42, Col: 5>
+<IDENTIFIER, "Local", Line: 42, Col: 13>
+<IDENTIFIER, "Var", Line: 42, Col: 18>
+<IDENTIFIER, "Local", Line: 43, Col: 5>
+<IDENTIFIER, "Var ", Line: 43, Col: 10>
+<ASSIGNMENT_OP, "=", Line: 43, Col: 14>
+<INTEGER, "100", Line: 43, Col: 16>
+<KEYWORD, "loop", Line: 45, Col: 5>
+<KEYWORD, "condition", Line: 46, Col: 5>
+<IDENTIFIER, "Local", Line: 46, Col: 15>
+<IDENTIFIER, "Var ", Line: 46, Col: 20>
+<RELATIONAL_OP, ">=", Line: 46, Col: 24>
+<INTEGER, "95", Line: 46, Col: 27>
+<PUNCTUATOR, "{", Line: 47, Col: 5>
+<IDENTIFIER, "Local", Line: 48, Col: 9>
+<IDENTIFIER, "Var ", Line: 48, Col: 14>
+<ASSIGNMENT_OP, "-=", Line: 48, Col: 18>
+<INTEGER, "1", Line: 48, Col: 21>
+<KEYWORD, "output", Line: 49, Col: 9>
+<STRING, "loop running", Line: 49, Col: 16>
+<PUNCTUATOR, "}", Line: 50, Col: 5>
+<KEYWORD, "return", Line: 52, Col: 5>
+<PUNCTUATOR, "}", Line: 53, Col: 1>
+<KEYWORD, "else", Line: 55, Col: 1>
+<PUNCTUATOR, "{", Line: 56, Col: 1>
+<KEYWORD, "break", Line: 57, Col: 5>
+<KEYWORD, "continue", Line: 58, Col: 5>
+<PUNCTUATOR, "}", Line: 59, Col: 1>
+<KEYWORD, "finish", Line: 61, Col: 1>
